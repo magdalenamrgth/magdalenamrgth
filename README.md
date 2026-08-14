@@ -9,8 +9,3 @@ Accounting Student at **HKBP Nommensen University** | Financial Analysis & Audit
 - 🔬 Published Research Author in Accounting & Digital Marketing (Check my **Google Scholar** on the left bar!).
 - 💡 Areas of Interest: **Financial Statement Analysis**, **Audit Working Papers**, **Financial Modeling**, & **Business Analytics**.
 - ✉️ Contact: [magdalena.sihombing@student.uhn.ac.id](mailto:magdalena.sihombing@student.uhn.ac.id)
-
----
-
-### 📌 Portfolio Projects
-*(Projects will be displayed here soon!)*
